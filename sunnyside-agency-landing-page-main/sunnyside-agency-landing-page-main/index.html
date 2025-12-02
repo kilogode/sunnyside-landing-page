@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Sunnyside agency landing page</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+
+  <link rel="stylesheet" href="./sunny.css">
+
+</head>
+<body>
+
+  <div id="whole-container">
+
+    <header>
+
+      <div class="header-wrapper">
+
+        <div class="nav">
+
+          <div class="logo">
+            <img src="./images/logo.svg" alt="">
+          </div>
+
+          <div class="right-nav">
+            <ul>
+              <li>About</li>
+              <li>Services</li>
+              <li>Projects</li>
+            </ul>
+
+            <button class="head-but">CONTACT</button>
+
+          </div>
+
+          <img id="icon-hamburger" src="./images/icon-hamburger.svg" alt="">
+
+        </div>
+
+      </div>
+
+      <div class="main-header">
+
+        <h1>WE ARE CREATIVES</h1>
+        <img src="./images/icon-arrow-down.svg" alt="">
+        
+      </div>
+
+    </header>
+
+    <section>
+
+      <div class="first-row">
+
+        <div class="first-row-left">
+          <h2>Transform your brand</h2>
+          <p>We are a full-service creative agency specializing in helping brands grow fast. 
+            Engage your clients through compelling visuals that do most of the marketing for you.
+          </p>
+          <a href="">LEARN MORE</a>
+        </div>
+
+        <div class="first-row-right"></div>
+
+      </div>
+
+      <div class="second-row">
+
+        <div class="second-row-left"></div>
+
+        <div class="second-row-right">
+          <h2>Stand out to the right audience</h2>
+          <p>Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we’ll build and extend your brand in digital places. </p>
+          <a href="">LEARN MORE</a>
+        </div>
+
+      </div>
+
+      <div class="third-row">
+
+        <div class="third-row-left">
+          <h2>Graphic design</h2>
+          <p>Great design makes you memorable. We deliver artwork that underscores your brand message and captures potential clients’ attention.</p>
+        </div>
+
+        <div class="third-row-right">
+          <h2>Photography</h2>
+          <p>Increase your credibility by getting the most stunning, high-quality photos that improve your business image.</p>
+        </div>
+
+      </div>
+
+      <div class="testimonials">
+        <h2>CLIENTS TESTIMONIALS</h2>
+        <div class="testimonial-wrapper">
+          <div class="testimonial-content">
+            <img src="./images/image-emily.jpg" alt="" class="id">
+            <p class="yarns"> We put our trust in Sunnyside and they delivered, making sure our needs were met and deadlines were always hit.</p>
+            <p class="name">Emily R.</p>
+            <P class="occu">Marketing Director</P>
+          </div>
+
+          <div class="testimonial-content">
+            <img src="./images/image-thomas.jpg" alt="" class="id">
+
+            <p class="yarns"> Sunnyside’s enthusiasm coupled with their keen interest in our brand’s success made it a satisfying and enjoyable experience.</p>
+            
+            <p class="name">Thomas S.</p>
+
+            <P class="occu">Chief Operating Officer</P>
+
+          </div>
+          
+          <div class="testimonial-content">
+            <img src="./images/image-jennie.jpg" alt="" class="id">
+            <p class="yarns"> Incredible end result! Our sales increased over 400% when we worked with Sunnyside. Highly recommended!</p>
+            <p class="name">Jennie F.</p>
+            <P class="occu">Business Owner</P>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+    <section class="images">
+      <div class="bottles"></div>
+      <div class="orange"></div>
+      <div class="cone"></div>
+      <div class="cubes"></div>
+    </section>
+
+    <footer>
+
+      <img id="logo" src="./images/logo.svg" alt="">
+
+
+      <ul>
+        <li> About</li>
+        <li>Services</li>
+        <li>Projects</li>      
+      </ul>
+
+      <ul class="icons">
+
+        <li><a href=""><img src="./images/icon-facebook.svg" alt=""></a></li>
+        <li><a href=""><img src="./images/icon-instagram.svg" alt=""></a></li>
+        <li><a href=""><img src="./images/icon-pinterest.svg" alt=""></a></li>
+        <li><a href=""><img src="./images/icon-twitter.svg" alt=""></a></li>
+
+      </ul>
+
+
+    </footer>
+
+    <div class="menu">
+      <ul>
+        <li>About</li>
+        <li>Services</li>
+        <li>Projects</li>
+        <li><button class="head-but">CONTACT</button></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <script>
+    const menu = document.querySelector('.menu');
+    const hamburger = document.getElementById('icon-hamburger');
+
+    hamburger.addEventListener('click', () => {
+        if(menu.style.display === "block"){
+            menu.style.display = "none";
+        } else{
+            menu.style.display = "block";
+        }
+    });
+  </script>
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Odeh Gilbert</a>.
+  </div>
+</body>
+</html>

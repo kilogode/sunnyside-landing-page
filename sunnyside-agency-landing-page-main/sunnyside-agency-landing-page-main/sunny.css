@@ -1,0 +1,726 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --Soft-red: hsl(7, 99%, 70%);
+    --Yellow: hsl(51, 100%, 49%);
+    --Dark-desaturated-cyan-graphic-design-text: hsl(167, 40%, 24%);
+    --Dark-blue-photography-text: hsl(198, 62%, 26%);
+    --Dark-moderate-cyan-footer: hsl(168, 34%, 41%);
+    --Very-dark-desaturated-blue: hsl(212, 27%, 19%);
+    --Very-dark-grayish-blue: hsl(213, 9%, 39%);
+    --Dark-grayish-blue: hsl(232, 10%, 55%);
+    --Grayish-blue: hsl(210, 4%, 67%);
+    --White: hsl(0, 0%, 100%);
+    
+}
+
+#whole-container{
+    width: 95%;
+    margin: 0 auto;
+    margin-bottom: 200px;
+}
+
+header{
+    width: 100%;
+    height: 150vh;
+    background-image: url(./images/desktop/image-header.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.header-wrapper{
+    padding: 20px 50px;
+}
+
+.nav{
+    display: flex;
+    gap: 2rem;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.right-nav{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav ul{
+    display: flex;
+    gap: 2rem;
+    list-style-type: none;
+    color: white;
+
+}
+
+#icon-hamburger{
+    display: none;
+    cursor: pointer;
+}
+
+.nav .right-nav ul li{
+    font-family: 'Barlow';
+}
+
+.nav .right-nav ul li:hover{
+    color: var(--Yellow);
+    cursor: pointer;
+}
+
+.head-but{
+    padding: 1rem 2rem;
+    color: black;
+    background: var(--White);
+    border: none;
+    border-radius: 2rem;
+    cursor: pointer;
+    font-family: 'Fraunces';
+    font-weight: 600;
+}
+
+.right-nav .head-but:hover{
+    background-color: hsla(187, 27%, 53%, 0.479);
+    color: var(--White);
+}
+
+.main-header{
+    color: white;
+    text-align: center;
+    margin-top: 150px;
+    height: 500px;
+    font-family: sans-serif;
+}
+
+.main-header h1{
+    
+    font-size: 70px;
+    font-family: 'Fraunces';
+    font-weight: 900;
+    word-spacing: 20px;
+    letter-spacing: 10px;
+
+}
+
+.main-header img{
+    
+    margin-top: 180px;
+    height: 200px;
+}
+
+.first-row{
+    display: flex;
+}
+
+.first-row-left{
+    width: 50%;
+    height: 600px;
+    padding: 150px;
+    
+}
+
+.first-row-left h2{
+    font-family: 'Fraunces';
+    font-size: 45px;
+    width: 400px;
+    height: 100px;
+    margin-bottom: 50px;
+    color: rgb(1, 1, 22);
+    opacity: 90%;
+}
+
+.first-row-left p{
+    font-family: 'Barlow';
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    line-height: 25px;
+    width: 450px;
+    color: var(--Dark-grayish-blue);
+    opacity: 90%;
+}
+
+.first-row-left a{
+    font-family: 'Fraunces';
+    color: black;
+    font-weight: 900;
+    text-decoration: underline;
+    text-decoration-color: yellow;
+    text-decoration-style: wavy;
+    text-decoration-thickness: 2px;
+
+}
+
+.first-row-left a:hover{
+    text-decoration-style: initial;
+    text-decoration-thickness: 4px;  
+}
+
+.first-row-right{
+    width: 50%;
+    height: 600px;
+    background-image: url(./images/desktop/image-transform.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.second-row{
+    display: flex;
+}
+
+.second-row-left{
+    width: 50%;
+    height: 600px;
+    background-image: url(./images/desktop/image-stand-out.jpg);
+    background-size: cover;
+}
+
+.second-row-right {
+
+    width: 50%;
+    height: 600px;
+    padding: 100px;
+}
+
+.second-row-right h2{
+    font-family: 'Fraunces';
+    font-size: 45px;
+    margin-bottom: 20px;
+    color: rgb(1, 1, 22);
+    opacity: 90%;
+}
+
+.second-row-right p{
+
+    font-family: 'Barlow';
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    line-height: 25px;
+    width: 450px;
+    color: var(--Dark-grayish-blue);
+    opacity: 90%;
+}
+
+.second-row-right a{
+    font-family: 'Fraunces';
+    color: black;
+    font-weight: 900;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: pink;
+    text-decoration-thickness: 2px;
+}
+
+.second-row-right a:hover{
+    text-decoration-style: initial;
+    text-decoration-thickness: 4px;
+}
+
+
+
+.third-row{
+    display: flex;
+}
+
+.third-row-left{
+    width: 50%;
+    height: 600px;
+    background-image: url(./images/desktop/image-graphic-design.jpg);
+    padding: 400px 150px 0;
+    text-align: center;
+    justify-items: center;
+}
+
+.third-row-left h2{
+    margin-bottom: 20px;
+    color: var(--Dark-desaturated-cyan-graphic-design-text);
+    font-family: 'Fraunces';
+}
+
+.third-row-left p{
+    font-family: 'Barlow';
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    line-height: 25px;
+    width: 400px;
+    color: var(--Dark-desaturated-cyan-graphic-design-text);
+    opacity: 60%;
+
+}
+
+
+
+.third-row-right{
+    width: 50%;
+    height: 600px;
+    background-image: url(./images/desktop/image-photography.jpg);
+    padding: 400px 150px 0;
+    text-align: center;
+    justify-items: center;
+}
+
+.third-row-right h2{
+    margin-bottom: 20px;
+    color: var(--Dark-blue-photography-text);
+    font-family: 'Fraunces';
+
+}
+
+.third-row-right p{
+    font-family: 'Barlow';
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    line-height: 25px;
+    width: 400px;
+    color: var(--Dark-blue-photography-text);
+    opacity: 60%;
+
+}
+
+.testimonials{
+    width: 100%;
+    height: 90vh;
+    padding: 10rem;
+}
+
+.testimonials h2{
+    text-align: center;
+    font-size: 28px;
+    font-family: 'Fraunces';
+    letter-spacing: 5px;
+    color: var(--Dark-grayish-blue);
+}
+
+.testimonial-wrapper{
+    display: flex;  
+    margin-top: 3rem;  
+}
+
+.testimonial-content> img{
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 100%;
+}
+
+.testimonial-content{
+    width: 33%;
+    padding: 1rem;
+    text-align: center;
+
+}
+
+.yarns{
+    font-family: 'Barlow';
+    margin-top: 30px;
+    margin-bottom: 50px;
+    font-weight: 500;
+    width: 300px;
+    line-height: 20px;
+    justify-self: center;
+    opacity: 90%;
+}
+
+.name{
+    margin-top: 3rem;
+    font-weight: 700;
+    font-size: 18px;
+    font-family: 'Fraunces';
+}
+
+.occu{
+    margin-top: 1rem;
+    font-size: 14px;
+    color: var(--Grayish-blue);
+    font-family: 'Barlow';
+    font-weight: 500;
+}
+
+.images{
+    width: 100%;
+    display: flex;
+}
+
+.bottles{
+    background-image: url(./images/desktop/image-gallery-milkbottles.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 25%;
+    height: 600px;
+}
+
+.orange{
+    background-image: url(./images/desktop/image-gallery-orange.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 25%;
+    height: 600px;
+}
+
+.cone{
+    background-image: url(./images/desktop/image-gallery-cone.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 25%;
+    height: 600px;
+}
+
+.cubes{
+    background-image: url(./images/desktop/image-gallery-sugarcubes.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 25%;
+    height: 600px;
+}
+
+footer{
+    background-color: var(--Dark-moderate-cyan-footer);
+    margin-top: -160px;
+    text-align: center;
+    height: 300px;
+}
+
+#logo{
+    filter: brightness(0) saturate(100%) invert(16%) ;
+    
+}
+
+footer img{
+    padding-top: 4rem;
+    fill: yellow;
+}
+
+footer ul{
+    margin-top: 2rem;
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+
+}
+
+footer ul li{
+    color: var(--Dark-desaturated-cyan-graphic-design-text);
+    font-family: 'Barlow';
+    cursor: pointer;
+    font-weight: 600;
+}
+
+footer ul li:hover{
+    color: var(--White);
+}
+
+footer > .contacts{
+    color: white;
+}
+
+footer > .icons{
+    margin-top: -1rem;
+
+}
+
+footer > .icons img{
+    margin: 1rem;
+    cursor: pointer;
+
+}
+
+.icons img:hover{
+    filter: brightness(0) invert(1);
+}
+
+.menu{
+    display: none;
+}
+
+
+@media (max-width: 768px){
+
+    #whole-container{
+        width: 95%;
+        margin: 0 auto;
+        margin-bottom: 200px;
+    }
+
+    header{
+        width: 100%;
+        height: 600px;
+        background-image: url(./images/mobile/image-header.jpg);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .right-nav{
+        display: none;
+    }   
+
+    .right-nav ul{
+        display: block;
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    #icon-hamburger{
+        display: block;
+
+    }
+
+    .main-header{
+        margin-top: 50px;
+        height: 400px;
+    }
+
+    .main-header h1{
+    font-size: 40px;
+    word-spacing: 10px;
+    letter-spacing: 5px;
+    }
+
+    .main-header img{
+        margin-top: 110px;
+        height: 120px;
+    }
+
+    .first-row , .images{
+        flex-direction: column-reverse;
+    }
+
+    .third-row{
+        flex-direction: column;
+    }
+
+    .second-row{
+        flex-direction: column;
+    }
+
+    .testimonial-wrapper{
+        flex-direction: column;
+    }
+
+    .testimonial-content{
+        flex-direction: column;
+    }
+
+
+    .first-row-right{
+        width: 100%;
+        height: 350px;
+        background-image: url(./images/desktop/image-transform.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .first-row-left{
+        width: 100%;
+        height: 450px;
+        padding: 20px;   
+        text-align: center;
+    }
+
+    .first-row-left h2{
+        font-size: 40px;
+        width: 400px;
+        height: auto;
+        margin-bottom: 20px;
+        justify-self: center;
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .first-row-left p{
+        width: 100%;
+        justify-self: center;
+        text-align: center;
+        font-size: 20px;
+        height: 150px;
+        line-height: 30px
+    }
+
+
+    .second-row-left{
+        width: 100%;
+        height: 350px;
+        background-image: url(./images/mobile/image-stand-out.jpg);
+        background-size: cover;
+
+    }
+
+    .second-row-right{
+        width: 100%;
+        height: 450px;
+        padding: 20px;
+        text-align: center;
+    }
+
+
+    .second-row-right h2{
+        font-size: 40px;
+        height: auto;
+        margin-bottom: 20px;
+        justify-self: center;
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .second-row-right p{
+        width: 90%;
+        justify-self: center;
+        text-align: center;
+        font-size: 20px;
+        height: 200px;
+        line-height: 30px
+    }
+
+
+    .third-row-left, .third-row-right{
+        width: 100%;
+        height: 600px;
+        padding: 400px 20px 0;
+    }
+
+    .third-row-left{
+        background-image: url(./images/mobile/image-graphic-design.jpg);
+        background-size: cover;
+        text-align: center;
+    }
+
+    .third-row-right{
+        background-image: url(./images/mobile/image-photography.jpg);
+        background-size: cover;
+        text-align: center;
+    }
+
+    .third-row-right h2, .third-row-left h2{
+        font-size: 30px;
+    }
+
+    .third-row-right p, .third-row-left p{
+        font-size: 16px;
+        margin: 0 auto;
+        justify-self: center;
+        width: 95%;
+    }
+
+    .testimonials{
+        height: auto;
+        justify-items: center;
+    }
+
+    .testimonial-wrapper{
+        align-items: center;
+    }
+
+
+    .name{
+        margin-top: 3rem;
+        font-weight: 700;
+        font-size: 16px;
+        font-family: 'Fraunces';
+        width: 200px;
+        justify-self: center;
+    }
+
+    .occu{
+        margin-top: 1rem;
+        font-size: 12px;
+        color: var(--Grayish-blue);
+        font-family: 'Barlow';
+        font-weight: 500;
+        width: 150px;
+        justify-self: center;
+    }
+
+    .images{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 0;
+        width: 100%;
+        height: 400px;
+        overflow: hidden;
+        
+    }
+
+    .bottles, .orange, .cone, .cubes{
+        width: 100%;
+        height: 100%;
+    }   
+
+    .orange{
+        background-image: url(./images/mobile/image-gallery-orange.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .bottles{
+        background-image: url(./images/mobile/image-gallery-milkbottles.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .cone{
+        background-image: url(./images/mobile/image-gallery-cone.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .cubes{
+        background-image: url(./images/mobile/image-gallery-sugar-cubes.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    footer{
+        margin-top: 0;
+    }
+
+    .menu{
+        display: block;
+        background-color: white;
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 70%;
+        height: auto;
+        margin-top: 50px;
+        display: none;
+   
+    }
+
+    .menu ul{
+        list-style: none;
+        padding: 2rem;
+        text-align: center;
+        gap: 2rem;
+        display: flex;
+        flex-direction: column;
+        font-family: 'Barlow';
+    
+    }
+
+    .head-but{
+        padding: 1rem 2rem;
+        color: black;
+        background: var(--Yellow);
+        border: none;
+        border-radius: 2rem;
+        cursor: pointer;
+        font-family: 'Fraunces';
+        font-weight: 600;
+    }
+
+
+
+
+}
